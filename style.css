@@ -9,7 +9,8 @@ body {
   font-family: 'Roboto', 'Public Sans', sans-serif;
   background: #FCFCFC;
   color: #0F172A;
-  width: 1280px;
+  max-width: 1280px;
+  width: 100%;
   margin: 0 auto;
   min-height: 100vh;
   position: relative;
@@ -176,6 +177,7 @@ ul { list-style: none; }
   position: absolute;
   pointer-events: none;
   z-index: 0;
+  opacity: 0.85;
 }
 
 .bg-claw-left {
@@ -372,7 +374,7 @@ ul { list-style: none; }
   gap: 16px;
   padding: 40px 32px;
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .stat-card {
@@ -1155,4 +1157,223 @@ ul { list-style: none; }
   height: 32px;
   object-fit: contain;
   border-radius: 6px;
+}
+
+
+/* ===== RESPONSIVE - TABLET ===== */
+@media (max-width: 1024px) {
+  .hero-container {
+    flex-direction: column;
+  }
+
+  .hero-left {
+    width: 100%;
+    padding-top: 40px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+    line-height: 52px;
+  }
+
+  .hero-right {
+    min-height: 300px;
+  }
+
+  .stats-bar {
+    flex-wrap: wrap;
+  }
+
+  .stat-card {
+    min-width: calc(50% - 12px);
+  }
+
+  .capabilities-grid {
+    flex-wrap: wrap;
+  }
+
+  .capability-card {
+    min-width: calc(50% - 16px);
+  }
+
+  .agent-card-inner {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .eco-grid {
+    flex-wrap: wrap;
+  }
+
+  .eco-card {
+    min-width: calc(50% - 12px);
+  }
+
+  .role-grid {
+    flex-direction: column;
+  }
+
+  .bg-claw-left {
+    width: 500px;
+    left: -150px;
+  }
+
+  .bg-claw-right {
+    width: 400px;
+    right: -60px;
+  }
+}
+
+
+/* ===== RESPONSIVE - MOBILE ===== */
+@media (max-width: 640px) {
+  .top-nav {
+    padding: 0 16px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 32px 16px 0;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: -1px;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-right {
+    min-height: 200px;
+  }
+
+  .stats-bar {
+    padding: 24px 16px;
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-width: 100%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.95);
+  }
+
+  .capabilities-section {
+    padding: 24px 16px;
+    gap: 32px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .capability-card {
+    min-width: 100%;
+  }
+
+  .agent-card-section {
+    padding: 32px 16px;
+  }
+
+  .agent-card-inner {
+    padding: 24px;
+    border-radius: 24px;
+    gap: 32px;
+  }
+
+  .agent-card-title {
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .id-card {
+    width: 280px;
+  }
+
+  .ecosystem-section {
+    padding: 32px 16px;
+  }
+
+  .eco-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .eco-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .eco-card {
+    min-width: 100%;
+  }
+
+  .role-section {
+    padding: 48px 16px;
+  }
+
+  .role-card {
+    padding: 32px;
+    border-radius: 24px;
+  }
+
+  .role-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .footer-inner {
+    padding: 0 16px;
+    gap: 40px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .footer-columns {
+    gap: 32px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+
+  .bg-claw-left {
+    width: 320px;
+    left: -120px;
+    top: 380px;
+  }
+
+  .bg-claw-right {
+    width: 280px;
+    right: -80px;
+    top: -40px;
+  }
 }
